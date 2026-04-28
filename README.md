@@ -1,6 +1,6 @@
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=KeybinSanchez/MSFPractica3)
 
-# Práctica 3: Sistema musculoesquelético
+# Práctica 4: Sistema endócrino
 
 ## Información de la estudiante
 
@@ -24,28 +24,26 @@ La asignatura de Modelado de Sistemas Fisiológicos forma parte del plan de estu
 
 ## Objetivos
 
-1. Calcular la función de transferencia del modelo biomecánico del sistema musculoesquelético representado mediante un circuito RLC de segundo orden.
+1. Calcular la función de transferencia del modelo biomecánico del sistema endócrino representado mediante un circuito RLC de segundo orden.
 2. Determinar el modelo de ecuaciones integro-diferenciales.
 3. Calcular el error en estado estacionario y la estabilidad del sistema.
 4. Emular y simular la respuesta del circuito en Simulink/Simscape.
-5. Sintonizar las ganancias de un controlador PID para regular la posición o fuerza del segmento musculoesquelético.
+5. Sintonizar las ganancias de un controlador PID.
 6. Obtener la respuesta en lazo abierto y en lazo cerrado con el controlador PID en Spyder/Python.
 7. Elaborar el diagrama del sistema.
 
 ## Descripción detallada del sistema
 
-El sistema musculoesquelético puede modelarse mediante analogías eléctricas que capturan sus propiedades viscoelásticas e inerciales. Un modelo simplificado de segundo orden, representado por un circuito RLC en serie, permite describir la dinámica de un segmento corporal o de una articulación sometida a fuerzas externas o activación muscular:
+El sistema endocrino regula diversas funciones fisiológicas mediante la secreción y transporte de hormonas a través del torrente sanguíneo, las cuales actúan sobre órganos diana para generar respuestas específicas. Esta dinámica puede modelarse de forma simplificada mediante un circuito eléctrico de segundo orden tipo RLC, representando los procesos de secreción, transporte y respuesta hormonal bajo las siguientes consideraciones:
 
-1. Resistencia (R): Representa la fricción y la viscosidad de los tejidos (músculos, tendones, ligamentos y cartílago) que disipan energía durante el movimiento. Corresponde al amortiguamiento del sistema.
-
-2. Inductancia (L): Representa la inercia del segmento corporal, es decir, la resistencia al cambio en la velocidad (masa inercial).
-
-3. Capacitancia (C): Representa la compliancia o elasticidad de los tejidos (por ejemplo, la distensibilidad de los tendones y la capacidad de almacenar energía elástica).
-
-La entrada al sistema puede ser la fuerza muscular generada o una fuerza externa aplicada F(t), y la salida puede ser el desplazamiento x(t) o el ángulo articular. Este modelo es análogo al de un sistema masa-resorte-amortiguador, ampliamente utilizado en biomecánica para estudiar la respuesta del sistema musculoesquelético ante perturbaciones, el control postural y el diseño de prótesis u órtesis.
+1. La secreción hormonal desde una glándula (como el hipotálamo o la hipófisis) se modela como una fuente de entrada Ve(t), que representa un estímulo inicial al sistema, como una señal homeostática o neural.
+2. El proceso de transporte y difusión de las hormonas en el torrente sanguíneo se representa mediante una resistencia R1, asociada a las pérdidas y retardos en la señal hormonal durante su desplazamiento.
+3. El almacenamiento temporal o acumulación de hormonas en tejidos o compartimentos intermedios se modela mediante un capacitor C, el cual describe la capacidad del sistema para regular la disponibilidad hormonal en el tiempo.
+4. La respuesta del órgano diana (como la tiroides o las glándulas suprarrenales) se representa mediante una segunda rama que incluye una resistencia R2 y una inductancia L, donde R2 modela la resistencia al cambio en la concentración hormonal y L representa la inercia o retardo en la respuesta biológica.
+5. Se identifican dos variables principales en el sistema: el flujo de secreción hormonal Fe(t) y la respuesta del sistema en el órgano diana Fs(t), análogas a las variables de entrada y salida del circuito eléctrico.
 
 ## Palabras clave
-Sistema Musculoesquelético; Circuito RLC; Controlador PID; Modelo biomecánico; Simulaciones numéricas, Fuerza-Voltaje.
+Sistema endócrino; Circuito RLC; Controlador PID; Modelo biomecánico; Simulaciones numéricas, EID, Función de transferencia.
 
 ## Lista de archivos incluidos en el repositorio
 
@@ -56,6 +54,7 @@ Sistema Musculoesquelético; Circuito RLC; Controlador PID; Modelo biomecánico;
 5. Imágenes de las simulaciones \[.pdf].
 6. Evidencia del análisis matemático: función de transferencia, modelo de ecuaciones integro-diferenciales, error en estado estacionario y estabilidad en lazo abierto.
 7. Modelo fisiológico en Biorender o BioArt.
+8. Imagen en el osciloscopio. 
 
 ## Referencias
 
