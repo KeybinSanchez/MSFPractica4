@@ -1,0 +1,26 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: 'Práctica 4: Sistema endócrino'
+message: Modelado de Sistemas Fisiológicos / Ingeniería Biomédica
+type: software
+authors:
+  - given-names: Keybin D.
+    family-names: Sanchez Perez
+    email: l23210721@tectijuana.edu.mx
+    affiliation: Tecnológico Nacional de México
+identifiers:
+  - type: url
+    value: 'https://github.com/KeybinSanchez/MSFPractica4.git'
+    description: Repositorio GitHub
+repository-code: 'https://github.com/KeybinSanchez/MSFPractica4.git'
+keywords:
+  - Sistema endócrino
+  - Circuito RCL
+  - Función de Transferencia
+  - EID
+  - Controlador PID
+  - Modelo biomecánico
+version: '1.0'
+date-released: '2026-04-28'
